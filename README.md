@@ -13,12 +13,14 @@ It patches the main game text, the menu and button labels, and the startup scree
 ## Install
 
 1. Update the game through the official launcher, including the download on the title screen, then close the game.
-2. Download `AzurTL.exe` from the [latest release](https://github.com/sickerine/azurtl/releases/latest) and run it.
-3. It finds the game folder, asks for an optional API key, and patches the game. Windows asks for administrator permission if the game folder needs it.
+2. Download `AzurTL.exe` from the [latest release](https://github.com/sickerine/azurtl/releases/latest) and open it.
+3. Check the game folder (it's found automatically on most PCs) and press **Patch and play**. Windows asks for administrator permission if the game folder needs it.
+
+**Advanced** shows how much of the game is in English and from where, an optional API key, **Add to Steam** and the log.
 
 ## Play from Steam
 
-In Steam, choose **Games → Add a Non-Steam Game to My Library**, pick `AzurTL.exe`, then open the shortcut's **Properties** and set **Launch Options** to `play`.
+Turn on **Advanced** and press **Add to Steam**. It adds an "Azur Promilia" shortcut that runs `AzurTL.exe play` and restarts Steam so it shows up. To do it by hand, add `AzurTL.exe` as a non-Steam game and set its launch options to `play`.
 
 Pressing Play updates the translation when anything changed, then starts the game. If Steam runs as administrator, there's no permission prompt.
 
@@ -37,7 +39,7 @@ Update through the official launcher as usual, then press Play. Lines that are n
 
 | Command | What it does |
 | --- | --- |
-| `AzurTL.exe` | Setup, then patch |
+| `AzurTL.exe` | Opens the window |
 | `AzurTL.exe play` | Patch if needed, start the game, wait until it closes |
 | `AzurTL.exe patch` | Patch if needed |
 | `AzurTL.exe dry-run` | Count what would be translated, without changing anything |
