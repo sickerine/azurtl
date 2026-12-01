@@ -4,11 +4,11 @@ English for the Japanese PC client of Azur Promilia, built on top of [KiboTL](ht
 
 KiboTL's English covers most of the game, but a game update leaves its new lines in Japanese until KiboTL catches up. AzurTL keeps KiboTL's English and fills those gaps:
 
-1. **KiboTL's English** comes from KiboTL's own prebuilt files whenever they match your game build, so every menu, button and line looks exactly as KiboTL made it, fonts included. Until KiboTL catches up with a game update, AzurTL uses their text repository instead.
-2. **Shared translations** from this repository cover lines KiboTL hasn't translated yet. They're published once per game update, so you don't need anything else.
+1. **KiboTL's English**, downloaded from their text repository each time it changes. Like KiboTL's own patcher, AzurTL gives every menu, button and line the exact English KiboTL wrote for that spot, two-line buttons included.
+2. **Shared translations** from this repository cover lines KiboTL hasn't translated yet. They're updated automatically whenever the maintainer's PC translates something new, so you don't need anything else.
 3. **Your own API key** (optional) translates anything still left with Claude, using the surrounding scene, the speaker and KiboTL's glossary.
 
-It patches the main game text, the menu and button labels, the fonts and the startup screen. The original files are backed up before anything changes. `AzurTL.exe` also updates itself: each start checks for a newer release and switches to it.
+It patches the main game text, the menu and button labels, the fonts (when KiboTL's fit) and the startup screen. The original files are backed up before anything changes. `AzurTL.exe` also updates itself: each start checks for a newer release and switches to it.
 
 ## Install
 
