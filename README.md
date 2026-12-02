@@ -4,11 +4,11 @@ English for the Japanese PC client of Azur Promilia, built on top of [KiboTL](ht
 
 KiboTL's English covers most of the game, but a game update leaves its new lines in Japanese until KiboTL catches up. AzurTL keeps KiboTL's English and fills those gaps:
 
-1. **KiboTL's English**, downloaded from their text repository each time it changes. Like KiboTL's own patcher, AzurTL gives every menu, button and line the exact English KiboTL wrote for that spot, two-line buttons included.
+1. **KiboTL's English**, downloaded from their release package and text repository each time either changes. Like KiboTL's own patcher, AzurTL gives every menu, button and line the exact English KiboTL wrote for that spot, two-line buttons included.
 2. **Shared translations** from this repository cover lines KiboTL hasn't translated yet. They're updated automatically whenever the maintainer's PC translates something new, so you don't need anything else.
-3. **Your own API key** (optional) translates anything still left with Claude, using the surrounding scene, the speaker and KiboTL's glossary.
+3. **Your own API key** (optional) translates anything still left with Claude, using the surrounding scene, the speaker and KiboTL's glossary. A name it translates comes out the same in every line that uses it.
 
-It patches the main game text, the menu and button labels, the fonts (when KiboTL's fit) and the startup screen. The original files are backed up before anything changes. `AzurTL.exe` also updates itself: each start checks for a newer release and switches to it.
+It patches the main game text, the menu and button labels, KiboTL's fonts and the startup screen. The original files are backed up before anything changes. `AzurTL.exe` also updates itself: each start checks for a newer release and switches to it.
 
 ## Install
 
@@ -31,7 +31,7 @@ Update through the official launcher as usual, then press Play. Lines that are n
 ## Things to know
 
 - AzurTL edits game files, as KiboTL and other translation patches do. The game uses an anti-cheat system; this is your call.
-- KiboTL's English isn't copied into this repository. AzurTL downloads it from KiboTL's own repository.
+- KiboTL's English isn't copied into this repository. AzurTL downloads it from KiboTL's own repository and releases.
 - This repository holds the releases only: `AzurTL.exe` and the shared translations.
 - Settings, backups and logs live in `%LOCALAPPDATA%\AzurTL`. To undo the patch, repair the game in the official launcher.
 
