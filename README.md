@@ -22,11 +22,15 @@ It patches the main game text, the menu and button labels, KiboTL's fonts and th
 
 Turn on **Advanced** and press **Add to Steam**. It adds an "Azur Promilia" shortcut that runs `AzurTL.exe play` and restarts Steam so it shows up. To do it by hand, add `AzurTL.exe` as a non-Steam game and set its launch options to `play`.
 
-Pressing Play updates the translation when anything changed, then starts the game. If Steam runs as administrator, there's no permission prompt.
+Pressing Play starts the game at once when nothing changed since the last patch. New text from KiboTL or the shared translations doesn't hold the game up: AzurTL translates what's missing while the game is open and patches when you close it. If Steam runs as administrator, there's no permission prompt.
 
 ## After a game update
 
-Update through the official launcher as usual, then press Play. Lines that are new in the update stay Japanese until KiboTL or the shared translations cover them, or until your API key translates them.
+The game often updates itself at its title screen, and all its text is Japanese until it is patched again. When Play started the game, AzurTL translates the new lines while the game is still open and patches as soon as you close it. If you close it within ten minutes of pressing Play, the game starts again by itself, in English.
+
+After an update through the official launcher, press Play: the patch runs before the game starts.
+
+Lines that are new in the update stay Japanese until KiboTL or the shared translations cover them, or until your API key translates them.
 
 ## Things to know
 
@@ -40,6 +44,7 @@ Update through the official launcher as usual, then press Play. Lines that are n
 | Command | What it does |
 | --- | --- |
 | `AzurTL.exe` | Opens the window |
-| `AzurTL.exe play` | Patch if needed, start the game, wait until it closes |
+| `AzurTL.exe play` | Start the game, patching first only when the game's own files are new; translate new text while it is open and patch when it closes |
 | `AzurTL.exe patch` | Patch if needed |
+| `AzurTL.exe prepare` | Translate what's missing without touching the game's files (`play` runs this while the game is open) |
 | `AzurTL.exe dry-run` | Count what would be translated, without changing anything |
